@@ -1,0 +1,3 @@
+C:/Users/Sydne/source/repos/Raytracing_In_A_Weekend/build/CMakeFiles/inOneWeekend.dir
+C:/Users/Sydne/source/repos/Raytracing_In_A_Weekend/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Sydne/source/repos/Raytracing_In_A_Weekend/build/CMakeFiles/ZERO_CHECK.dir
